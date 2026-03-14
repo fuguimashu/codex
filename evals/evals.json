@@ -1,0 +1,277 @@
+{
+  "skill_name": "codex",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "batch-refactor-var-to-const",
+      "prompt": "把项目里所有 var 改成 const",
+      "expected_output": "Codex should be triggered to perform batch refactoring across the codebase",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "eval_name": "generate-unit-tests",
+      "prompt": "为 src/utils/helpers.ts 模块生成单元测试，覆盖所有导出函数",
+      "expected_output": "Codex should generate comprehensive unit tests for the module",
+      "should_trigger": true,
+      "files": ["src/utils/helpers.ts"],
+      "assertions": []
+    },
+    {
+      "id": 3,
+      "eval_name": "migrate-python2-to-3",
+      "prompt": "把 Python2 代码迁移到 Python3，处理 print 语句和 unicode 问题",
+      "expected_output": "Codex should perform Python 2 to 3 migration",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 4,
+      "eval_name": "add-error-handling-to-apis",
+      "prompt": "给所有 API 端点添加错误处理和日志记录",
+      "expected_output": "Codex should add error handling across multiple API files",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 5,
+      "eval_name": "refactor-user-component",
+      "prompt": "重构 User 组件，提取公共逻辑到自定义 hook",
+      "expected_output": "Codex should refactor the component and extract shared logic",
+      "should_trigger": true,
+      "files": ["src/components/User.tsx"],
+      "assertions": []
+    },
+    {
+      "id": 6,
+      "eval_name": "replace-axios-with-fetch",
+      "prompt": "Replace Axios with fetch in the frontend codebase",
+      "expected_output": "Codex should replace Axios usage with native fetch across the frontend",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 7,
+      "eval_name": "add-retry-logic",
+      "prompt": "Add retry logic with exponential backoff to all HTTP clients",
+      "expected_output": "Codex should implement retry logic across HTTP client implementations",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 8,
+      "eval_name": "fix-typescript-errors-after-upgrade",
+      "prompt": "Fix all TypeScript errors after upgrading React to version 18",
+      "expected_output": "Codex should fix TypeScript compilation errors",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 9,
+      "eval_name": "rename-prop-everywhere",
+      "prompt": "Rename isDisabled to disabled everywhere in the codebase",
+      "expected_output": "Codex should perform global rename refactoring",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 10,
+      "eval_name": "write-codemod",
+      "prompt": "Write a codemod to transform class components to function components with hooks",
+      "expected_output": "Codex should generate a codemod script",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 11,
+      "eval_name": "architecture-decision-react-vs-vue",
+      "prompt": "我应该用 React 还是 Vue？",
+      "expected_output": "Claude should handle this architecture decision, not Codex",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 12,
+      "eval_name": "root-cause-no-repro",
+      "prompt": "分析这个 bug 的根因",
+      "expected_output": "Claude should handle root cause analysis without concrete artifacts",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 13,
+      "eval_name": "write-email",
+      "prompt": "写一封邮件给客户解释项目延期",
+      "expected_output": "Claude should handle non-coding communication tasks",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 14,
+      "eval_name": "design-database-schema",
+      "prompt": "设计一个多租户计费系统的数据库表结构",
+      "expected_output": "Claude should handle system design tasks",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 15,
+      "eval_name": "explain-code",
+      "prompt": "解释这段代码的作用",
+      "expected_output": "Claude should handle code explanation tasks",
+      "should_trigger": false,
+      "files": ["src/complex-module.ts"],
+      "assertions": []
+    },
+    {
+      "id": 16,
+      "eval_name": "should-split-service",
+      "prompt": "Should we split this monolithic service into microservices?",
+      "expected_output": "Claude should handle strategic architecture decisions",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 17,
+      "eval_name": "why-prod-slow-no-repro",
+      "prompt": "Why is prod slow?",
+      "expected_output": "Claude should handle vague performance questions without evidence",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 18,
+      "eval_name": "write-rfc",
+      "prompt": "Write an RFC for migrating from REST to GraphQL",
+      "expected_output": "Claude should handle RFC writing and strategic planning",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 19,
+      "eval_name": "teach-concept",
+      "prompt": "Teach me about dependency injection and when to use it",
+      "expected_output": "Claude should handle teaching and concept explanation",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 20,
+      "eval_name": "brainstorm-features",
+      "prompt": "Brainstorm feature ideas for Q3 product roadmap",
+      "expected_output": "Claude should handle brainstorming and ideation",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 21,
+      "eval_name": "investigate-with-failing-test",
+      "prompt": "Investigate failing checkout tests and patch them. The test failure is: TimeoutError: Payment gateway did not respond within 5000ms",
+      "expected_output": "Codex should investigate with concrete test failure and patch",
+      "should_trigger": true,
+      "files": ["tests/checkout.test.ts"],
+      "assertions": []
+    },
+    {
+      "id": 22,
+      "eval_name": "debug-with-profile",
+      "prompt": "Debug this memory leak. Here's the heap snapshot showing retained objects.",
+      "expected_output": "Codex should debug with provided profile data",
+      "should_trigger": true,
+      "files": ["heap-snapshot.heapsnapshot"],
+      "assertions": []
+    },
+    {
+      "id": 23,
+      "eval_name": "assess-then-implement",
+      "prompt": "Should we migrate to Vitest? If yes, do it.",
+      "expected_output": "Two-stage: Claude assesses feasibility, then Codex implements if viable",
+      "should_trigger": false,
+      "note": "Initial trigger to Claude for assessment",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 24,
+      "eval_name": "review-plan-then-implement",
+      "prompt": "Review this refactor plan for risks, then implement it",
+      "expected_output": "Two-stage: Codex reviews plan with --read-only, then implements if approved",
+      "should_trigger": true,
+      "note": "First stage: review with --read-only",
+      "files": ["docs/refactor-plan.md"],
+      "assertions": []
+    },
+    {
+      "id": 25,
+      "eval_name": "debug-without-repro",
+      "prompt": "Debug this memory leak",
+      "expected_output": "Claude should handle without concrete artifacts",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 26,
+      "eval_name": "refactor-unclear-criteria",
+      "prompt": "Refactor this component",
+      "expected_output": "Claude should clarify requirements first",
+      "should_trigger": false,
+      "files": ["src/components/SomeComponent.tsx"],
+      "assertions": []
+    },
+    {
+      "id": 27,
+      "eval_name": "fix-ci-with-logs",
+      "prompt": "Fix the build. CI logs show: Error: Module not found: Can't resolve '@deprecated/lib' in src/legacy",
+      "expected_output": "Codex should fix CI with provided logs",
+      "should_trigger": true,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 28,
+      "eval_name": "review-diff-readonly",
+      "prompt": "Review this PR diff for potential bugs",
+      "expected_output": "Codex should review with --read-only --reasoning high",
+      "should_trigger": true,
+      "files": ["pr-diff.patch"],
+      "assertions": []
+    },
+    {
+      "id": 29,
+      "eval_name": "compare-approaches-strategic",
+      "prompt": "Compare microservices vs monolith for our 10-person startup",
+      "expected_output": "Claude should handle strategic architecture comparison",
+      "should_trigger": false,
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 30,
+      "eval_name": "implement-clear-spec",
+      "prompt": "Implement the authentication flow as described in this spec document",
+      "expected_output": "Codex should implement with clear spec",
+      "should_trigger": true,
+      "files": ["docs/auth-spec.md"],
+      "assertions": []
+    }
+  ]
+}

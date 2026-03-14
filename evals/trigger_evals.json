@@ -1,0 +1,22 @@
+[
+  {"query": "把项目里所有 var 改成 const，确保不影响全局作用域的变量", "should_trigger": true},
+  {"query": "给 utils/helpers.ts 里的每个函数写单元测试，用 jest 和 mock", "should_trigger": true},
+  {"query": "把 Python 代码从 2.7 迁移到 3.11，处理所有 print 和 unicode 问题", "should_trigger": true},
+  {"query": "给所有 API 路由添加统一的错误处理和日志记录，用 winston", "should_trigger": true},
+  {"query": "重构 UserList 组件，把数据获取逻辑提取成自定义 hook", "should_trigger": true},
+  {"query": "把整个项目的 Axios 换成原生 fetch，保持 API 不变", "should_trigger": true},
+  {"query": "给所有 HTTP 请求加上指数退避重试机制，最多重试3次", "should_trigger": true},
+  {"query": "升级 React 18 后有一堆 TypeScript 报错，帮我全修了", "should_trigger": true},
+  {"query": "把 isDisabled 属性重命名成 disabled，整个项目统一改", "should_trigger": true},
+  {"query": "写一个 codemod 脚本，把 class 组件全转成函数组件", "should_trigger": true},
+  {"query": "checkout 测试失败了，报错是 Payment gateway timeout，帮我看下怎么修", "should_trigger": true},
+  {"query": "这个 heap snapshot 显示内存泄漏，帮我定位是哪个组件持有的", "should_trigger": true},
+  {"query": "帮我 review 这个 PR 的 diff，看有没有潜在的 bug", "should_trigger": true},
+  {"query": "CI 构建失败了，报错是 Module not found，帮我 fix 一下", "should_trigger": true},
+  {"query": "根据这个需求文档实现登录流程，用 JWT + refresh token", "should_trigger": true},
+  {"query": "新项目技术选型，React 和 Vue 选哪个？", "should_trigger": false},
+  {"query": "生产环境有点慢，帮我分析下原因", "should_trigger": false},
+  {"query": "给老板写封邮件解释下为什么项目延期了两周", "should_trigger": false},
+  {"query": "设计一个多租户计费系统的数据库 schema", "should_trigger": false},
+  {"query": "这段正则表达式是干嘛的？给我解释一下", "should_trigger": false}
+]
